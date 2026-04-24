@@ -1,0 +1,7 @@
+{
+  "name": "Dra. Kelly de Paula | Harmonização Facial RJ",
+  "description": "Site profissional para Dra. Kelly de Paula, especialista em harmonização facial e estética avançada no Rio de Janeiro.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
